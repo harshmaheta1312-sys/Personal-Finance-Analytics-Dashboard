@@ -1,0 +1,30 @@
+[
+    {
+        "title": "electricity",
+        "amount": 1776.0,
+        "payment": "upi",
+        "category": "bill",
+        "date": "25-05-2026 11:59"
+    },
+    {
+        "title": "uber",
+        "amount": 500.0,
+        "payment": "upi",
+        "category": "travel",
+        "date": "25-05-2026 12:00"
+    },
+    {
+        "title": "petrol",
+        "amount": 200.0,
+        "payment": "upi",
+        "category": "Fuel",
+        "date": "25-05-2026 12:02"
+    },
+    {
+        "title": "grocery",
+        "amount": 7850.0,
+        "payment": "card",
+        "category": "household",
+        "date": "25-05-2026 12:19"
+    }
+]
